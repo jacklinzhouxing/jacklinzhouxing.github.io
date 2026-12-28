@@ -72,7 +72,7 @@ const CVSection = () => (
               <ul className="space-y-2 text-sm text-muted-foreground leading-relaxed">
                 <li className="flex gap-2">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-primary/50 shrink-0" />
-                  <span>PhD, Sociology, Georgia Institute of Technology, 2025 (Graduate Certificate in Public Policy)</span>
+                  <span>PhD, Sociology, Georgia Institute of Technology, 2025 (Graduate Certificates in Public Policy; Science, Technology and Society)</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-primary/50 shrink-0" />
@@ -80,7 +80,7 @@ const CVSection = () => (
                 </li>
                 <li className="flex gap-2">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-primary/50 shrink-0" />
-                  <span>MA, Social Science, Hong Kong University of Science and Technology, 2017</span>
+                  <span>MA, Social Science (Distinction), Hong Kong University of Science and Technology, 2017</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-primary/50 shrink-0" />
@@ -98,6 +98,9 @@ const CVSection = () => (
                 <h3 className="font-serif-display font-semibold text-foreground text-base">Selected Publications</h3>
               </div>
               <ul className="space-y-3 text-sm text-muted-foreground leading-relaxed">
+                <li>
+                  Huang, J., &amp; <strong className="text-foreground">Xing, J. L.</strong> (2026). Surveillance path dependence: Technological and institutional lock-in of digital surveillance infrastructures in China. <em>Social Science Computer Review</em>.
+                </li>
                 <li>
                   <strong className="text-foreground">Xing, J. L.</strong>, &amp; Zhang, J. (2026). Drive to grow: Spatial frictions and struggles in a Chinese Ride-hailing platform's scale-making. <em>Global Media and China</em>, 20594364261456948.
                 </li>
@@ -137,6 +140,14 @@ const CVSection = () => (
                 <li className="flex gap-2">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-primary/50 shrink-0" />
                   <span>Book Review Editor, <em>East Asian Science, Technology and Society: An International Journal</em> (2026–2028)</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-primary/50 shrink-0" />
+                  <span>Editorial Board Member, <em>New Language, Media &amp; Culture</em> (2026–)</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-primary/50 shrink-0" />
+                  <span>Editorial Assistant (English), <em>Journal of Dialectics of Nature</em> 《自然辩证法通讯》 (2026–)</span>
                 </li>
               </ul>
             </div>

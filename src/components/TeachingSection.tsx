@@ -23,6 +23,21 @@ const TeachingSection = () => (
           </p>
         </div>
 
+        {/* Instructor */}
+        <div className="mb-8">
+          <h3 className="font-serif text-lg font-semibold text-foreground mb-6">Instructor</h3>
+          <ul className="space-y-3 text-muted-foreground">
+            <li className="pl-5 border-l-2 border-primary/20">
+              <span className="font-serif font-semibold text-foreground">Public Management for Technology Innovation</span>
+              <span className="text-sm ml-1">(PG, Hong Kong University of Science and Technology, Fall 2026)</span>
+            </li>
+            <li className="pl-5 border-l-2 border-primary/20">
+              <span className="font-serif font-semibold text-foreground">Introduction to Science, Technology, and Society</span>
+              <span className="text-sm ml-1">(UG, X-Academy, 2022)</span>
+            </li>
+          </ul>
+        </div>
+
         {/* Guest Lecturer */}
         <div className="mb-8">
           <h3 className="font-serif text-lg font-semibold text-foreground mb-6">Guest Lecturer</h3>

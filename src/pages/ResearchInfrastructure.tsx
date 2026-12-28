@@ -9,6 +9,11 @@ const ResearchInfrastructure = () => (
     publications={[
       {
         year: 2026,
+        title: "Surveillance Path Dependence: Technological and Institutional Lock-In of Digital Surveillance Infrastructures in China",
+        url: "https://doi.org/10.1177/08944393261497164",
+      },
+      {
+        year: 2026,
         title: "Rethinking AI From the Mobile End: An Assemblage-Centered Lens",
         url: "https://journals.sagepub.com/doi/10.1177/20501579261458249",
       },

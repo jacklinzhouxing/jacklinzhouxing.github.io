@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import ScrollManager from "@/components/ScrollManager";
 import ResearchAutomation from "./pages/ResearchAutomation.tsx";
 import ResearchInfrastructure from "./pages/ResearchInfrastructure.tsx";
 import ResearchGovernance from "./pages/ResearchGovernance.tsx";
@@ -18,6 +19,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter basename={import.meta.env.BASE_URL}>
+        <ScrollManager />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/research/automation" element={<ResearchAutomation />} />

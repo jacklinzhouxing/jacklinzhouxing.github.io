@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { motion } from "framer-motion";
 import type { LucideIcon } from "lucide-react";
+import Navbar from "@/components/Navbar";
 
 interface Publication {
   year: number;
@@ -24,24 +25,17 @@ const fadeUp = {
 
 const ResearchSubpageLayout = ({ icon: Icon, title, narrative, publications }: ResearchSubpageLayoutProps) => (
   <div className="min-h-screen bg-background text-foreground">
-    {/* Header */}
-    <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
-      <div className="max-w-3xl mx-auto px-6 py-4 flex items-center justify-between">
-        <Link to="/" className="font-serif-display text-lg font-semibold text-foreground hover:text-primary transition-colors">
-          Jack Linzhou Xing 邢麟舟
-        </Link>
-        <Link
-          to="/#research"
-          className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
-        >
-          <ArrowLeft size={14} />
-          Back to Home
-        </Link>
-      </div>
-    </header>
+    <Navbar />
 
     {/* Content */}
     <main className="max-w-3xl mx-auto px-6 py-16">
+      <Link
+        to="/#research"
+        className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors mb-8"
+      >
+        <ArrowLeft size={14} />
+        All research areas
+      </Link>
       <motion.div {...fadeUp}>
         <div className="flex items-center gap-3 mb-6">
           <Icon size={24} className="text-primary" />

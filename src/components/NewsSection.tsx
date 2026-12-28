@@ -9,6 +9,14 @@ interface NewsEntry {
 
 const newsItems: NewsEntry[] = [
   {
+    date: "August 2026",
+    content: (
+      <>
+        Joined the Division of Public Policy at the Hong Kong University of Science and Technology as an Assistant Professor.
+      </>
+    ),
+  },
+  {
     date: "August 12, 2026",
     content: (
       <>
@@ -85,11 +93,11 @@ const newsItems: NewsEntry[] = [
     date: "March 20, 2026",
     content: (
       <>
-        Organized the panel "Theorizing STS from China and beyond: Disciplinary development, epistemic exploration, and sociopolitical positioning" at the upcoming{" "}
+        Organized the panel series "Theorizing STS from China and beyond: Disciplinary development, epistemological exploration, and sociopolitical positioning" for the{" "}
         <a href="https://www.4sonline.org/meeting.php" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/70 underline underline-offset-2">
-          Society for Social Studies of Science Annual Conference 2026
-        </a>
-        . Abstract deadline: April 30, 2026. See the{" "}
+          Society for Social Studies of Science (4S) Annual Meeting 2026
+        </a>{" "}
+        in Toronto. See the{" "}
         <a href="https://docs.google.com/document/d/1pipYgSPOuNoQflyb-iwbPTNPMRLnit3n/edit?usp=sharing&ouid=100719509504817851767&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/70 underline underline-offset-2">
           CFP
         </a>

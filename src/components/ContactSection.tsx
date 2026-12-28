@@ -19,10 +19,12 @@ const socialLinks = [
 const ContactSection = () => {
   const [sent, setSent] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitting(true);
+    setError(null);
     const form = e.currentTarget;
     try {
       const res = await fetch("https://formspree.io/f/mpqooyev", {
@@ -33,9 +35,11 @@ const ContactSection = () => {
       if (res.ok) {
         setSent(true);
         form.reset();
+      } else {
+        setError("Sorry, your message could not be sent right now. Please try again later, or email me directly at xinglz@ust.hk.");
       }
     } catch {
-      // silently fail
+      setError("Sorry, your message could not be sent because of a network problem. Please check your connection and try again, or email me directly at xinglz@ust.hk.");
     } finally {
       setSubmitting(false);
     }
@@ -139,6 +143,15 @@ const ContactSection = () => {
                 <Send size={15} />
                 {submitting ? "Sending…" : "Send Message"}
               </button>
+              {error && (
+                <p role="alert" className="text-sm text-destructive leading-relaxed">
+                  {error}
+                </p>
+              )}
+              <p className="text-xs text-muted-foreground">
+                Prefer email? Write to{" "}
+                <a href="mailto:xinglz@ust.hk" className="text-primary hover:underline">xinglz@ust.hk</a>.
+              </p>
             </form>
           )}
         </motion.div>
