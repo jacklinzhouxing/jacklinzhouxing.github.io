@@ -54,10 +54,11 @@ const ResearchSection = () => (
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] as const, delay: i * 0.08 }}
+            className="h-full"
           >
             <Link
               to={item.href}
-              className="block border border-border rounded-sm p-6 bg-card scroll-mt-24 hover:border-primary/40 hover:shadow-sm transition-all duration-200 group"
+              className="block h-full border border-border rounded-sm p-6 bg-card scroll-mt-24 hover:border-primary/40 hover:shadow-sm transition-all duration-200 group"
             >
               <item.icon size={20} className="text-primary mb-3" />
               <h3 className="text-base font-semibold text-foreground font-serif-display mb-2 group-hover:text-primary transition-colors">

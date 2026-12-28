@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { BookOpen } from "lucide-react";
+import { BookOpen, FileText } from "lucide-react";
 
 const TeachingSection = () => (
   <section id="teaching" className="py-20 px-6 bg-muted/30">
@@ -26,15 +26,40 @@ const TeachingSection = () => (
         {/* Instructor */}
         <div className="mb-8">
           <h3 className="font-serif text-lg font-semibold text-foreground mb-6">Instructor</h3>
-          <ul className="space-y-3 text-muted-foreground">
-            <li className="pl-5 border-l-2 border-primary/20">
-              <span className="font-serif font-semibold text-foreground">Public Management for Technology Innovation</span>
-              <span className="text-sm ml-1">(PG, Hong Kong University of Science and Technology, Fall 2026)</span>
-            </li>
-            <li className="pl-5 border-l-2 border-primary/20">
-              <span className="font-serif font-semibold text-foreground">Introduction to Science, Technology, and Society</span>
-              <span className="text-sm ml-1">(UG, X-Academy, 2022)</span>
-            </li>
+          <ul className="space-y-6 text-muted-foreground">
+            {[
+              {
+                course: "Public Management for Technology Innovation",
+                code: "PPOL 5310",
+                school: "PG, Hong Kong University of Science and Technology, Fall 2026",
+                description:
+                  "A core course of the Master of Public Management program on how governments and organizations nurture and manage innovation: innovation management, collaboration, systems of innovation, science and technology policy, and the policy instruments available to public managers.",
+                syllabus: { href: "/teaching/PPOL5310_Fall2026_Syllabus.pdf", label: "Syllabus (PDF)" },
+              },
+              {
+                course: "Introduction to Science, Technology, and Society",
+                school: "UG, X-Academy, 2022; co-taught with Wanheng Hu",
+                description:
+                  "An introduction to the core perspectives of STS, from Kuhn's paradigms, the strong programme, and the social construction of technology to large technical systems, actor-network theory, and expertise and civic epistemologies, each paired with an empirical case.",
+                syllabus: { href: "/teaching/STS_XAcademy_2022_Syllabus.pdf", label: "Syllabus (PDF, in Chinese)" },
+              },
+            ].map((item) => (
+              <li key={item.course} className="pl-5 border-l-2 border-primary/20">
+                <span className="font-serif font-semibold text-foreground">{item.course}</span>
+                {item.code && <span className="text-sm text-muted-foreground ml-1.5">{item.code}</span>}
+                <span className="text-sm ml-1">({item.school})</span>
+                <p className="text-sm leading-relaxed mt-1.5">{item.description}</p>
+                <a
+                  href={item.syllabus.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 mt-2.5 px-3 py-1 rounded-sm border border-primary/30 text-sm font-medium text-primary hover:bg-primary/5 hover:border-primary/60 transition-colors"
+                >
+                  <FileText size={14} />
+                  {item.syllabus.label}
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
 
