@@ -9,6 +9,42 @@ interface NewsEntry {
 
 const newsItems: NewsEntry[] = [
   {
+    date: "December 8, 2026",
+    content: (
+      <>
+        Gave an invited talk "Riding with the State: Didi and Precarious Symbiosis between State and Platforms in China" in the Entrepreneurship &amp; Innovation in the Global China Series at Xi'an Jiaotong-Liverpool University (online).
+      </>
+    ),
+  },
+  {
+    date: "November 12, 2026",
+    content: (
+      <>
+        Gave an invited talk "The Evolution of Labor Skills in the Service Sector in the Era of Digital Automation: A Process-Based Analytical Framework and Its Policy Implications" at the School of Public Policy, Central South University.
+      </>
+    ),
+  },
+  {
+    date: "October 10, 2026",
+    content: (
+      <>
+        Organized the panel series "Theorizing STS from China and beyond: Disciplinary development, epistemological exploration, and sociopolitical positioning" at the Society for Social Studies of Science (4S) Annual Meeting in Toronto.
+      </>
+    ),
+  },
+  {
+    date: "October 8, 2026",
+    content: (
+      <>
+        New article with J. Huang published in <em>Social Science Computer Review</em>:{" "}
+        <a href="https://journals.sagepub.com/doi/10.1177/08944393261497164" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/70 underline underline-offset-2">
+          Surveillance path dependence: Technological and institutional lock-in of digital surveillance infrastructures in China
+        </a>
+        .
+      </>
+    ),
+  },
+  {
     date: "August 2026",
     content: (
       <>
