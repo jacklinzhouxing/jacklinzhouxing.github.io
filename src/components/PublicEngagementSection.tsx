@@ -19,6 +19,7 @@ const englishMedia = [
 ];
 
 const chineseMedia = [
+  { year: 2026, title: "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？ (Shanghai's crackdown on unlicensed ride-hailing: Who benefits, and who bears the cost of change?)", outlet: "BBC News 中文 (BBC News Chinese)", type: "Interview", url: "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad" },
   { year: 2025, title: "技术创新背后的劳动变迁 (Labor Transformation behind Technological Innovation)", outlet: "信睿周报 (TheThinker Weekly)", url: "https://mp.weixin.qq.com/s/USg1rESJu4MdVm1OWWQqcw" },
   { year: 2025, title: "平台经济从何处来，往何处去? (Where Does the Platform Economy Come From, and Where Is It Going?)", outlet: "信睿周报 (TheThinker Weekly)", url: "https://mp.weixin.qq.com/s/t899a93AWaXVBTiSB1Df6g" },
   { year: 2023, title: '严肃谈一下"工作不断贬值"这个问题 (A Serious Discussion on the Devaluation of Work)', outlet: "地球知识局 (Bureau of Knowledge about the Earth)", url: "https://mp.weixin.qq.com/s/hU7sIdJMjXlH2iQl3u_QEA" },

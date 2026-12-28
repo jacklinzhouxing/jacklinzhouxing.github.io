@@ -9,6 +9,18 @@ interface NewsEntry {
 
 const newsItems: NewsEntry[] = [
   {
+    date: "December 25, 2026",
+    content: (
+      <>
+        Interviewed by 余美霞 in the <em>BBC News 中文</em> (BBC News Chinese) article:{" "}
+        <a href="https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/70 underline underline-offset-2">
+          上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？
+        </a>{" "}
+        (Shanghai's crackdown on unlicensed ride-hailing: Who benefits, and who bears the cost of change?).
+      </>
+    ),
+  },
+  {
     date: "December 8, 2026",
     content: (
       <>
