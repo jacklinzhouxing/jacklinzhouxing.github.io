@@ -1,23 +1,23 @@
 import { motion } from "framer-motion";
-import { BookOpen, FileText } from "lucide-react";
+import { FileText } from "lucide-react";
 
 const TeachingSection = () => (
-  <section id="teaching" className="py-20 px-6 bg-muted/30">
-    <div className="max-w-3xl mx-auto">
+  <section id="teaching" className="py-20 border-t border-border bg-muted/30">
+    <div className="max-w-3xl mx-auto px-6">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-10 flex items-center gap-3">
-          <BookOpen className="text-primary" size={28} />
+        <h2 className="text-2xl md:text-3xl font-serif-display font-semibold text-foreground mb-2">
           Teaching
         </h2>
+        <div className="w-12 h-px bg-primary/40 mb-10" />
 
         {/* Teaching Interests */}
         <div className="mb-10">
-          <h3 className="font-serif text-lg font-semibold text-foreground mb-4">Teaching Interests</h3>
+          <h3 className="font-serif-display text-lg font-semibold text-foreground mb-4">Teaching Interests</h3>
           <p className="text-muted-foreground leading-relaxed">
             Sociology of Technology and Work; Science, Technology, and Society (STS); Innovation Policy; Digital Governance; and Chinese Society.
           </p>
@@ -25,7 +25,7 @@ const TeachingSection = () => (
 
         {/* Instructor */}
         <div className="mb-8">
-          <h3 className="font-serif text-lg font-semibold text-foreground mb-6">Instructor</h3>
+          <h3 className="font-serif-display text-lg font-semibold text-foreground mb-6">Instructor</h3>
           <ul className="space-y-6 text-muted-foreground">
             {[
               {
@@ -45,7 +45,7 @@ const TeachingSection = () => (
               },
             ].map((item) => (
               <li key={item.course} className="pl-5 border-l-2 border-primary/20">
-                <span className="font-serif font-semibold text-foreground">{item.course}</span>
+                <span className="font-serif-display font-semibold text-foreground">{item.course}</span>
                 {item.code && <span className="text-sm text-muted-foreground ml-1.5">{item.code}</span>}
                 <span className="text-sm ml-1">({item.school})</span>
                 <p className="text-sm leading-relaxed mt-1.5">{item.description}</p>
@@ -65,7 +65,7 @@ const TeachingSection = () => (
 
         {/* Guest Lecturer */}
         <div className="mb-8">
-          <h3 className="font-serif text-lg font-semibold text-foreground mb-6">Guest Lecturer</h3>
+          <h3 className="font-serif-display text-lg font-semibold text-foreground mb-6">Guest Lecturer</h3>
           <ul className="space-y-4 text-muted-foreground">
             {[
               { course: "Contemporary Chinese Society", school: "Harvard University, 2026", lecture: "How to build a platform in China?" },
@@ -77,7 +77,7 @@ const TeachingSection = () => (
               { course: "Introduction to Sociology", school: "Georgia Institute of Technology, 2022–2023", lecture: "Testing the promise of the gig economy\" & \"Technology and future of work" },
             ].map((item, i) => (
               <li key={i} className="pl-5 border-l-2 border-primary/20">
-                <span className="font-serif font-semibold text-foreground">{item.course}</span>
+                <span className="font-serif-display font-semibold text-foreground">{item.course}</span>
                 <span className="text-sm text-muted-foreground ml-1">({item.school})</span>
                 <br />
                 <span className="text-sm italic text-muted-foreground/80">Lecture: "{item.lecture}"</span>
@@ -88,14 +88,14 @@ const TeachingSection = () => (
 
         {/* Teaching Assistant */}
         <div className="mb-8">
-          <h3 className="font-serif text-lg font-semibold text-foreground mb-6">Teaching Assistant</h3>
+          <h3 className="font-serif-display text-lg font-semibold text-foreground mb-6">Teaching Assistant</h3>
           <ul className="space-y-3 text-muted-foreground">
             <li className="pl-5 border-l-2 border-primary/20">
-              <span className="font-serif font-semibold text-foreground">Introduction to Sociology</span>
+              <span className="font-serif-display font-semibold text-foreground">Introduction to Sociology</span>
               <span className="text-sm ml-1">(Georgia Institute of Technology, 2022–2023)</span>
             </li>
             <li className="pl-5 border-l-2 border-primary/20">
-              <span className="font-serif font-semibold text-foreground">Science, Technology, Medicine and Race</span>
+              <span className="font-serif-display font-semibold text-foreground">Science, Technology, Medicine and Race</span>
               <span className="text-sm ml-1">(Georgia Institute of Technology, 2021)</span>
             </li>
           </ul>
@@ -103,10 +103,10 @@ const TeachingSection = () => (
 
         {/* Tutorial Instructor */}
         <div>
-          <h3 className="font-serif text-lg font-semibold text-foreground mb-6">Tutorial Instructor</h3>
+          <h3 className="font-serif-display text-lg font-semibold text-foreground mb-6">Tutorial Instructor</h3>
           <ul className="space-y-3 text-muted-foreground">
             <li className="pl-5 border-l-2 border-primary/20">
-              <span className="font-serif font-semibold text-foreground">Technology, Power and Culture in the Global Age</span>
+              <span className="font-serif-display font-semibold text-foreground">Technology, Power and Culture in the Global Age</span>
               <span className="text-sm ml-1">(The University of Hong Kong, 2018)</span>
             </li>
           </ul>

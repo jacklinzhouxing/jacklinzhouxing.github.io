@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import headshot from "@/assets/headshot.jpg";
+import headshotSmall from "@/assets/headshot-240.jpg";
 
 const fadeUp = {
   initial: { opacity: 0, y: 16 },
@@ -15,6 +16,11 @@ const HomeSection = () => (
         <div className="shrink-0">
           <img
             src={headshot}
+            srcSet={`${headshotSmall} 240w, ${headshot} 480w`}
+            sizes="(min-width: 768px) 192px, 160px"
+            width={480}
+            height={587}
+            fetchPriority="high"
             alt="Jack Linzhou Xing"
             className="w-40 h-48 md:w-48 md:h-56 object-cover rounded-sm shadow-md"
           />

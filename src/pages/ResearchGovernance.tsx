@@ -35,7 +35,7 @@ const ResearchGovernance = () => (
       {
         year: 2019,
         title: "Restricted generalizability of city innovation policies: The case of e-hailing in China",
-        url: "https://academic.oup.com/spp/article/47/1/148/5592229",
+        url: "https://academic.oup.com/spp/article/46/6/805/5564003",
       },
     ]}
   />

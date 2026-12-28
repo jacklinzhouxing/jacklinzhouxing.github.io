@@ -182,11 +182,12 @@ const CVSection = () => (
         <motion.div
           {...fadeUp}
           transition={{ ...fadeUp.transition, delay: 0.15 }}
-          className="lg:col-span-3 rounded-sm border border-border shadow-sm overflow-hidden bg-background"
+          className="hidden lg:block lg:col-span-3 rounded-sm border border-border shadow-sm overflow-hidden bg-background"
         >
           <iframe
             src={CV_URL}
             title="Curriculum Vitae"
+            loading="lazy"
             className="w-full border-0"
             style={{ height: "900px" }}
           />
